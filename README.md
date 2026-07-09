@@ -21,7 +21,7 @@
 
 ## 🎮 在线演示
 
-👉 [交互式 Demo](https://xiaorunbao.github.io/react-rainbow-menu/) | 📖 [Storybook 文档](https://xiaorunbao.github.io/react-rainbow-menu/)
+👉 [交互式 Demo](https://xiaorunbao.github.io/storybook/) | 📖 [Storybook 文档](https://xiaorunbao.github.io/react-rainbow-menu/)
 
 ![Rainbow Menu Demo](https://raw.githubusercontent.com/xiaorunbao/react-rainbow-menu/master/demo.gif)
 
@@ -57,18 +57,18 @@ function App() {
   // 点击圆点按钮时计算精确中心位置
   const handleCircleClick = (e: React.MouseEvent) => {
     e.stopPropagation();
-    
+  
     if (!circleRef.current || !containerRef.current) return;
-    
+  
     // 获取按钮的边界矩形
     const buttonRect = circleRef.current.getBoundingClientRect();
     // 获取容器的边界矩形（用于坐标转换）
     const containerRect = containerRef.current.getBoundingClientRect();
-    
+  
     // 计算按钮相对于容器的中心坐标
     const centerX = buttonRect.left - containerRect.left + buttonRect.width / 2;
     const centerY = buttonRect.top - containerRect.top + buttonRect.height / 2;
-    
+  
     setPosition({ x: centerX, y: centerY });
     setShow(!show);
   };
@@ -127,11 +127,11 @@ function App() {
         <MenuItem data="home" onItemClick={() => console.log('首页')}>
           🏠 首页
         </MenuItem>
-        
+    
         <MenuItem data="profile" onItemClick={() => console.log('个人中心')}>
           👤 个人中心
         </MenuItem>
-        
+    
         <SubMenu
           data="tools"
           itemView="🛠️ 工具箱"
@@ -141,7 +141,7 @@ function App() {
           <MenuItem data="calc" onItemClick={() => console.log('计算器')}>
             🧮 计算器
           </MenuItem>
-          
+      
           <MenuItem data="notes" onItemClick={() => console.log('笔记')}>
             📝 笔记
           </MenuItem>
@@ -236,18 +236,18 @@ export default App;
 
 ### Menu 组件
 
-| 属性 | 类型 | 默认值 | 说明 |
-|------|------|--------|------|
-| `show` | `boolean` | `false` | 控制菜单显示/隐藏 |
-| `centerX` | `number` | `0` | 菜单中心 X 坐标 |
-| `centerY` | `number` | `0` | 菜单中心 Y 坐标 |
-| `innerRadius` | `number` | `60` | 内圈半径 (px) |
-| `outerRadius` | `number` | `120` | 外圈半径 (px) |
-| `animation` | `string \| string[]` | `"fade"` | 动画类型 |
-| `animationTimeout` | `number` | `150` | 动画时长 (ms) |
-| `maxLayers` | `number` | `3` | 最大嵌套层数 |
-| `drawBackground` | `boolean` | `false` | 显示背景圆 |
-| `theme` | `'light' \| 'dark'` | `'light'` | 主题模式 |
+| 属性                 | 类型                  | 默认值      | 说明              |
+| -------------------- | --------------------- | ----------- | ----------------- |
+| `show`             | `boolean`           | `false`   | 控制菜单显示/隐藏 |
+| `centerX`          | `number`            | `0`       | 菜单中心 X 坐标   |
+| `centerY`          | `number`            | `0`       | 菜单中心 Y 坐标   |
+| `innerRadius`      | `number`            | `60`      | 内圈半径 (px)     |
+| `outerRadius`      | `number`            | `120`     | 外圈半径 (px)     |
+| `animation`        | `string \| string[]` | `"fade"`  | 动画类型          |
+| `animationTimeout` | `number`            | `150`     | 动画时长 (ms)     |
+| `maxLayers`        | `number`            | `3`       | 最大嵌套层数      |
+| `drawBackground`   | `boolean`           | `false`   | 显示背景圆        |
+| `theme`            | `'light' \| 'dark'`  | `'light'` | 主题模式          |
 
 #### 动画类型
 
@@ -259,11 +259,11 @@ export default App;
 
 ### MenuItem 组件
 
-| 属性 | 类型 | 说明 |
-|------|------|------|
-| `data` | `any` | 附加数据，传递给回调函数 |
-| `onItemClick` | `(event, index, data) => void` | 点击事件处理 |
-| `style` | `React.CSSProperties` | 自定义样式 |
+| 属性            | 类型                             | 说明                     |
+| --------------- | -------------------------------- | ------------------------ |
+| `data`        | `any`                          | 附加数据，传递给回调函数 |
+| `onItemClick` | `(event, index, data) => void` | 点击事件处理             |
+| `style`       | `React.CSSProperties`          | 自定义样式               |
 
 **回调参数说明**:
 
@@ -273,14 +273,14 @@ export default App;
 
 ### SubMenu 组件
 
-| 属性 | 类型 | 默认值 | 说明 |
-|------|------|--------|------|
-| `itemView` | `string \| ReactNode` | - | 在父菜单中显示的内容 |
-| `displayView` | `string \| ReactNode` | `"← Back"` | 返回按钮文字/组件 |
-| `displayPosition` | `DisplayPosition` | `"center"` | 返回按钮位置 |
-| `data` | `any` | - | 附加数据 |
-| `onItemClick` | `function` | - | 子菜单项点击回调 |
-| `onDisplayClick` | `function` | - | 返回按钮点击回调 |
+| 属性                | 类型                   | 默认值        | 说明                 |
+| ------------------- | ---------------------- | ------------- | -------------------- |
+| `itemView`        | `string \| ReactNode` | -             | 在父菜单中显示的内容 |
+| `displayView`     | `string \| ReactNode` | `"← Back"` | 返回按钮文字/组件    |
+| `displayPosition` | `DisplayPosition`    | `"center"`  | 返回按钮位置         |
+| `data`            | `any`                | -             | 附加数据             |
+| `onItemClick`     | `function`           | -             | 子菜单项点击回调     |
+| `onDisplayClick`  | `function`           | -             | 返回按钮点击回调     |
 
 #### DisplayPosition 可选值
 
@@ -430,12 +430,12 @@ if (offset) {
 
 ## 📊 性能基准
 
-| 指标 | 数值 |
-|------|------|
-| **Gzip 大小** | ~8KB |
-| **首次渲染** | < 16ms |
-| **动画帧率** | 60 FPS |
-| **内存占用** | ~2MB |
+| 指标                 | 数值               |
+| -------------------- | ------------------ |
+| **Gzip 大小**  | ~8KB               |
+| **首次渲染**   | < 16ms             |
+| **动画帧率**   | 60 FPS             |
+| **内存占用**   | ~2MB               |
 | **最大层级数** | 无限制 (推荐 ≤ 3) |
 
 *测试环境: Chrome 120, MacBook Pro M1, 5 个菜单项*
@@ -461,7 +461,7 @@ npm run storybook
 npm run rollup
 ```
 
-## 📄 许可证
+📄 许可证
 
 [MIT License](LICENSE) © 2024 [xiaorunbao](https://github.com/xiaorunbao)
 
@@ -474,9 +474,3 @@ npm run rollup
 ---
 
 <div align="center">
-
-**⭐ 如果这个项目对你有帮助，请给一个 Star 支持！⭐**
-
-Made with ❤️ by [@xiaorunbao](https://github.com/xiaorunbao)
-
-</div>
