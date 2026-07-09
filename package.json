@@ -1,13 +1,13 @@
 {
-  "name": "@spaceymonk/react-radial-menu",
+  "name": "@xiaorunbao/react-rainbow-menu",
   "version": "2.1.0",
-  "description": "React radial menu with sub menu support, animations and themes.",
+  "description": "React rainbow menu with sub menu support, animations and themes.",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/spaceymonk/react-radial-menu.git"
+    "url": "git+https://github.com/xiaorunbao/react-rainbow-menu.git"
   },
   "bugs": {
-    "url": "https://github.com/spaceymonk/react-radial-menu/issues"
+    "url": "https://github.com/xiaorunbao/react-rainbow-menu/issues"
   },
   "scripts": {
     "rollup": "rollup -c",
@@ -15,19 +15,21 @@
     "build-storybook": "storybook build"
   },
   "keywords": [
+    "rainbow-menu",
     "radial-menu",
     "context-menu",
+    "circular-menu",
     "react",
     "react-component",
+    "react-rainbow-menu",
     "react-radial-menu",
     "react-context-menu",
     "react-radial-context-menu",
-    "circular-menu",
     "react-circular-menu",
     "react-circular-context-menu"
   ],
-  "author": "Berktug K. Ozkan <b.kaan.ozkan@gmail.com> (https://github.com/spaceymonk)",
-  "homepage": "https://spaceymonk.github.io/react-radial-menu/",
+  "author": "xiaorunbao <xiaorunbao@example.com> (https://github.com/xiaorunbao)",
+  "homepage": "https://xiaorunbao.github.io/react-rainbow-menu/",
   "license": "MIT",
   "devDependencies": {
     "@babel/preset-env": "^7.22.9",

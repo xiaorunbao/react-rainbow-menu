@@ -1,0 +1,101 @@
+import { Meta } from '@storybook/blocks';
+
+<Meta title="Welcome" />
+
+# 🎯 React Radial Menu 欢迎使用！
+
+欢迎使用 **React Radial Menu** 组件库！这是一个功能强大的径向菜单组件，支持多层导航和丰富的动画效果。
+
+## ✨ 主要特性
+
+- 🎨 **多层导航** - 支持最多 3 层菜单嵌套
+- 🎬 **流畅动画** - 提供 fade、scale 等多种动画效果
+- 🎯 **灵活定位** - 支持自定义中心位置和半径
+- 🖱️ **多种触发方式** - 支持点击和右键菜单
+- 🎨 **完全可定制** - 支持自定义样式和内容
+
+## 📚 快速开始
+
+### 基础示例
+
+👉 点击左侧导航栏的 **"Examples/Three Layer Menu"** → 选择 **"ThreeLayerExample**
+
+### 更多示例
+
+在左侧导航栏中查找以下示例：
+
+**Examples 分类：**
+1. **Three Layer Menu**
+   - ThreeLayerExample - 三层菜单基础示例
+   - CustomMaxLayers - 自定义最大层数示例
+2. **Fixed Three Layer Menu (No Overlap)**
+   - FixedThreeLayerExample - 固定位置无重叠菜单
+3. **FINAL - Perfect Three Layer Menu**
+   - FinalPerfectExample - 完美实现的三层菜单
+4. **Enhanced Menu with Selection State**
+   - EnhancedSelectionExample - 带选择状态的增强版
+
+**Tutorials 分类：**
+5. **MenuItemAndSubMenu** - 菜单项和子菜单教程
+6. **BasicControls** - 基础控制参数教程
+7. **Animations** - 动画效果演示
+
+## 🚀 组件 API
+
+### Menu 组件
+
+主要的菜单容器组件，用于包裹所有菜单项。
+
+```tsx
+<Menu
+  show={show}
+  innerRadius={60}
+  outerRadius={120}
+  centerX={200}
+  centerY={200}
+  maxLayers={3}
+  animation="fade"
+>
+  {/* 菜单项 */}
+</Menu>
+```
+
+### MenuItem 组件
+
+叶子节点菜单项，用于执行具体操作。
+
+```tsx
+<MenuItem data={"item-1"} onItemClick={() => console.log("clicked")}>
+  菜单项文本
+</MenuItem>
+```
+
+### SubMenu 组件
+
+子菜单容器，可以包含更多 MenuItem 或 SubMenu。
+
+```tsx
+<SubMenu
+  data={"submenu-1"}
+  displayPosition="center"
+  itemView="子菜单"
+  displayView="← 返回"
+>
+  {/* 子菜单内容 */}
+</SubMenu>
+```
+
+## 💡 使用技巧
+
+1. **右键菜单**：通过 `onContextMenu` 事件触发
+2. **点击外部关闭**：在外层容器添加点击事件
+3. **动画优化**：合理设置 `animationTimeout` 获得最佳体验
+4. **层级管理**：使用 `maxLayers` 控制最大嵌套深度
+
+## 🎨 自定义样式
+
+所有组件都支持通过 CSS 类名进行样式定制。查看 [Demo.stories.css](#) 了解更多样式选项。
+
+---
+
+开始探索吧！点击左侧导航栏的各个示例来了解组件的使用方法。

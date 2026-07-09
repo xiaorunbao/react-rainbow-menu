@@ -126,6 +126,7 @@ export const CustomMaxLayers: StoryObj = {
           className="menu-wrapper"
           style={{ width: "100%", height: "500px", position: "relative" }}
           ref={targetDiv}
+          onClick={() => show && setShow(false)}
         >
           <div
             ref={circleButtonRef}
