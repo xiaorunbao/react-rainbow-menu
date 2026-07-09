@@ -183,7 +183,7 @@ className={cx("base", { active, selected: isSelected })}  // ← 新增：select
 ### 基础用法
 
 ```tsx
-import { Menu, MenuItem, SubMenu } from '@spaceymonk/react-radial-menu';
+import { Menu, MenuItem, SubMenu } from '@xiaorunbao/react-rainbow-menu';
 
 function App() {
   const [show, setShow] = useState(false);

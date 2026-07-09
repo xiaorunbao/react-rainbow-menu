@@ -1,6 +1,6 @@
-# React Radial Menu
+# React Rainbow Menu
 
-🌈 **@xiaorunbao/react-rainbow-menu** - 高性能 React 径向菜单组件，支持多层嵌套子菜单、流畅动画和主题定制。
+🌈 **@xiaorunbao/react-rainbow-menu** - 高性能 React 彩虹菜单组件，支持多层嵌套子菜单、流畅动画和主题定制。
 
 [![npm version](https://img.shields.io/npm/v/@xiaorunbao/react-rainbow-menu.svg)](https://www.npmjs.com/package/@xiaorunbao/react-rainbow-menu)
 [![license](https://img.shields.io/npm/l/@xiaorunbao/react-rainbow-menu.svg)](https://github.com/xiaorunbao/react-rainbow-menu/blob/master/LICENSE)

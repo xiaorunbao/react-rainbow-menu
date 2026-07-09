@@ -18,7 +18,7 @@ export const ThreeLayerExample: StoryObj = {
     
     return (
       <div className="demo-wrapper">
-        <h1>Three-Layer Radial Menu Example</h1>
+        <h1>Three-Layer Rainbow Menu Example</h1>
         <p>
           This example demonstrates the new 3-layer navigation system.
           Click on "Sub Menu" to open layer 2, then click on "Deep Sub" to open layer 3.

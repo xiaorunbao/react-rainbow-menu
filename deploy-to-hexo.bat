@@ -11,7 +11,7 @@ echo.
 
 :: Check current directory
 if not exist ".storybook" (
-    echo [ERROR] Please run in react-radial-menu-master directory!
+    echo [ERROR] Please run in react-rainbow-menu directory!
     pause
     exit /b 1
 )
