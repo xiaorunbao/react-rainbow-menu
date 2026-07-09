@@ -12,7 +12,8 @@
   "scripts": {
     "rollup": "rollup -c",
     "storybook": "storybook dev -p 6006",
-    "build-storybook": "storybook build"
+    "build-storybook": "storybook build",
+    "deploy:docs": "deploy-to-hexo.bat"
   },
   "keywords": [
     "rainbow-menu",
