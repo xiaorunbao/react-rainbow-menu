@@ -21,7 +21,7 @@
 
 ## 🎮 在线演示
 
-👉 [交互式 Demo](https://xiaorunbao.github.io/storybook/) | 📖 [Storybook 文档](https://xiaorunbao.github.io/react-rainbow-menu/)
+👉 [交互式 Demo](https://xiaorunbao.github.io/storybook/) 
 
 ![Rainbow Menu Demo](https://raw.githubusercontent.com/xiaorunbao/react-rainbow-menu/master/demo.gif)
 
